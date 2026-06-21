@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>MindEase Demo</title>
+</head>
+<body>
+  <div data-composition-id="root" data-width="1920" data-height="1080" data-start="0" data-duration="35">
+
+    <!-- Scene 1: Title (0-3s) -->
+    <div id="s1" class="clip" data-start="0" data-duration="3" data-track-index="1"
+         style="position:absolute;top:0;left:0;width:1920px;height:1080px;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);display:flex;flex-direction:column;justify-content:center;align-items:center;">
+      <div style="font-size:96px;font-weight:700;color:#ffffff;font-family:Arial,sans-serif;">MindEase</div>
+      <div style="font-size:36px;font-weight:300;color:rgba(255,255,255,0.9);margin-top:24px;font-family:Arial,sans-serif;">本地心理健康助手</div>
+      <div style="font-size:28px;color:rgba(255,255,255,0.8);margin-top:16px;font-family:Arial,sans-serif;">完全离线运行 · 保护你的隐私</div>
+      <div style="position:absolute;bottom:60px;background:rgba(0,0,0,0.75);color:#ffffff;padding:16px 40px;border-radius:12px;font-size:26px;font-family:Arial,sans-serif;">欢迎使用 MindEase - 你的本地心理健康助手</div>
+    </div>
+
+    <!-- Scene 2: Main Page (3-7s) -->
+    <div id="s2" class="clip" data-start="3" data-duration="4" data-track-index="1"
+         style="position:absolute;top:0;left:0;width:1920px;height:1080px;background:#f8f9ff;display:flex;align-items:center;padding:80px 120px;gap:80px;">
+      <img src="main.png" style="width:700px;height:auto;border-radius:24px;box-shadow:0 20px 60px rgba(0,0,0,0.15);">
+      <div style="flex:1;">
+        <div style="font-size:56px;font-weight:700;color:#667eea;font-family:Arial,sans-serif;">情绪记录</div>
+        <div style="font-size:28px;color:#444444;margin-top:20px;line-height:1.6;font-family:Arial,sans-serif;">简单记录你的情绪状态和想法，1-10分评分系统，直观易用</div>
+        <div style="margin-top:24px;display:flex;gap:16px;flex-wrap:wrap;">
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 情绪评分</span>
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 想法记录</span>
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 一键分析</span>
+        </div>
+      </div>
+      <div style="position:absolute;bottom:60px;background:rgba(0,0,0,0.75);color:#ffffff;padding:16px 40px;border-radius:12px;font-size:26px;font-family:Arial,sans-serif;">第一步：记录你的情绪状态和想法</div>
+    </div>
+
+    <!-- Scene 3: Example 1 - Work Stress (7-11s) -->
+    <div id="s3" class="clip" data-start="7" data-duration="4" data-track-index="1"
+         style="position:absolute;top:0;left:0;width:1920px;height:1080px;background:#f8f9ff;display:flex;align-items:center;padding:80px 120px;gap:80px;">
+      <img src="example1.png" style="width:700px;height:auto;border-radius:24px;box-shadow:0 20px 60px rgba(0,0,0,0.15);">
+      <div style="flex:1;">
+        <div style="font-size:56px;font-weight:700;color:#667eea;font-family:Arial,sans-serif;">AI 智能分析</div>
+        <div style="font-size:28px;color:#444444;margin-top:20px;line-height:1.6;font-family:Arial,sans-serif;">当用户感到工作压力大时，AI 会分析情绪并提供专业建议</div>
+        <div style="margin-top:24px;display:flex;gap:16px;flex-wrap:wrap;">
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 情绪分析</span>
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 压力评估</span>
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 改善建议</span>
+        </div>
+      </div>
+      <div style="position:absolute;bottom:60px;background:rgba(0,0,0,0.75);color:#ffffff;padding:16px 40px;border-radius:12px;font-size:26px;font-family:Arial,sans-serif;">AI 分析工作压力，提供缓解建议</div>
+    </div>
+
+    <!-- Scene 4: Example 2 - Happy Life (11-15s) -->
+    <div id="s4" class="clip" data-start="11" data-duration="4" data-track-index="1"
+         style="position:absolute;top:0;left:0;width:1920px;height:1080px;background:#f8f9ff;display:flex;align-items:center;padding:80px 120px;gap:80px;">
+      <img src="example2.png" style="width:700px;height:auto;border-radius:24px;box-shadow:0 20px 60px rgba(0,0,0,0.15);">
+      <div style="flex:1;">
+        <div style="font-size:56px;font-weight:700;color:#667eea;font-family:Arial,sans-serif;">积极情绪</div>
+        <div style="font-size:28px;color:#444444;margin-top:20px;line-height:1.6;font-family:Arial,sans-serif;">当用户心情愉快时，AI 会给予肯定和鼓励</div>
+        <div style="margin-top:24px;display:flex;gap:16px;flex-wrap:wrap;">
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 情绪肯定</span>
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 正向强化</span>
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 健康建议</span>
+        </div>
+      </div>
+      <div style="position:absolute;bottom:60px;background:rgba(0,0,0,0.75);color:#ffffff;padding:16px 40px;border-radius:12px;font-size:26px;font-family:Arial,sans-serif;">识别积极情绪，给予正向反馈</div>
+    </div>
+
+    <!-- Scene 5: Example 3 - Encouragement (15-19s) -->
+    <div id="s5" class="clip" data-start="15" data-duration="4" data-track-index="1"
+         style="position:absolute;top:0;left:0;width:1920px;height:1080px;background:#f8f9ff;display:flex;align-items:center;padding:80px 120px;gap:80px;">
+      <img src="example3.png" style="width:700px;height:auto;border-radius:24px;box-shadow:0 20px 60px rgba(0,0,0,0.15);">
+      <div style="flex:1;">
+        <div style="font-size:56px;font-weight:700;color:#667eea;font-family:Arial,sans-serif;">温暖鼓励</div>
+        <div style="font-size:28px;color:#444444;margin-top:20px;line-height:1.6;font-family:Arial,sans-serif;">AI 提供温暖、支持性的鼓励话语，陪伴用户度过难关</div>
+        <div style="margin-top:24px;display:flex;gap:16px;flex-wrap:wrap;">
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 情感支持</span>
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 鼓励话语</span>
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 专业指导</span>
+        </div>
+      </div>
+      <div style="position:absolute;bottom:60px;background:rgba(0,0,0,0.75);color:#ffffff;padding:16px 40px;border-radius:12px;font-size:26px;font-family:Arial,sans-serif;">提供温暖鼓励，陪伴用户成长</div>
+    </div>
+
+    <!-- Scene 6: Example 4 - Learning (19-23s) -->
+    <div id="s6" class="clip" data-start="19" data-duration="4" data-track-index="1"
+         style="position:absolute;top:0;left:0;width:1920px;height:1080px;background:#f8f9ff;display:flex;align-items:center;padding:80px 120px;gap:80px;">
+      <img src="example4.png" style="width:700px;height:auto;border-radius:24px;box-shadow:0 20px 60px rgba(0,0,0,0.15);">
+      <div style="flex:1;">
+        <div style="font-size:56px;font-weight:700;color:#667eea;font-family:Arial,sans-serif;">学习支持</div>
+        <div style="font-size:28px;color:#444444;margin-top:20px;line-height:1.6;font-family:Arial,sans-serif;">当用户学习新技能时，AI 提供压力评估和坚持建议</div>
+        <div style="margin-top:24px;display:flex;gap:16px;flex-wrap:wrap;">
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 压力评估</span>
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 坚持建议</span>
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 成长陪伴</span>
+        </div>
+      </div>
+      <div style="position:absolute;bottom:60px;background:rgba(0,0,0,0.75);color:#ffffff;padding:16px 40px;border-radius:12px;font-size:26px;font-family:Arial,sans-serif;">陪伴学习成长，提供坚持动力</div>
+    </div>
+
+    <!-- Scene 7: History (23-27s) -->
+    <div id="s7" class="clip" data-start="23" data-duration="4" data-track-index="1"
+         style="position:absolute;top:0;left:0;width:1920px;height:1080px;background:#f8f9ff;display:flex;align-items:center;padding:80px 120px;gap:80px;">
+      <img src="history.png" style="width:700px;height:auto;border-radius:24px;box-shadow:0 20px 60px rgba(0,0,0,0.15);">
+      <div style="flex:1;">
+        <div style="font-size:56px;font-weight:700;color:#667eea;font-family:Arial,sans-serif;">历史记录</div>
+        <div style="font-size:28px;color:#444444;margin-top:20px;line-height:1.6;font-family:Arial,sans-serif;">保存所有情绪记录，随时回顾你的情绪变化历程</div>
+        <div style="margin-top:24px;display:flex;gap:16px;flex-wrap:wrap;">
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 时间戳记录</span>
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 详细内容</span>
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 本地存储</span>
+        </div>
+      </div>
+      <div style="position:absolute;bottom:60px;background:rgba(0,0,0,0.75);color:#ffffff;padding:16px 40px;border-radius:12px;font-size:26px;font-family:Arial,sans-serif;">完整记录你的情绪变化历程</div>
+    </div>
+
+    <!-- Scene 8: Trend (27-31s) -->
+    <div id="s8" class="clip" data-start="27" data-duration="4" data-track-index="1"
+         style="position:absolute;top:0;left:0;width:1920px;height:1080px;background:#f8f9ff;display:flex;align-items:center;padding:80px 120px;gap:80px;">
+      <img src="trend.png" style="width:700px;height:auto;border-radius:24px;box-shadow:0 20px 60px rgba(0,0,0,0.15);">
+      <div style="flex:1;">
+        <div style="font-size:56px;font-weight:700;color:#667eea;font-family:Arial,sans-serif;">情绪趋势</div>
+        <div style="font-size:28px;color:#444444;margin-top:20px;line-height:1.6;font-family:Arial,sans-serif;">可视化展示你的情绪变化趋势，发现情绪模式</div>
+        <div style="margin-top:24px;display:flex;gap:16px;flex-wrap:wrap;">
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 趋势图表</span>
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 数据分析</span>
+          <span style="padding:12px 24px;background:rgba(118,75,162,0.1);border-radius:12px;color:#764ba2;font-family:Arial,sans-serif;">✓ 模式识别</span>
+        </div>
+      </div>
+      <div style="position:absolute;bottom:60px;background:rgba(0,0,0,0.75);color:#ffffff;padding:16px 40px;border-radius:12px;font-size:26px;font-family:Arial,sans-serif;">可视化展示你的情绪变化趋势</div>
+    </div>
+
+    <!-- Scene 9: Closing (31-35s) -->
+    <div id="s9" class="clip" data-start="31" data-duration="4" data-track-index="1"
+         style="position:absolute;top:0;left:0;width:1920px;height:1080px;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);display:flex;flex-direction:column;justify-content:center;align-items:center;">
+      <div style="font-size:72px;font-weight:700;color:#ffffff;font-family:Arial,sans-serif;">完全隐私保护</div>
+      <div style="font-size:32px;color:rgba(255,255,255,0.9);margin-top:20px;font-family:Arial,sans-serif;">所有数据本地处理，无云端依赖</div>
+      <div style="margin-top:40px;padding:20px 48px;background:rgba(255,255,255,0.2);border-radius:50px;color:#ffffff;font-size:28px;font-weight:600;font-family:Arial,sans-serif;">开始使用 MindEase</div>
+      <div style="position:absolute;bottom:60px;background:rgba(0,0,0,0.75);color:#ffffff;padding:16px 40px;border-radius:12px;font-size:26px;font-family:Arial,sans-serif;">MindEase - 你的隐私，你的数据</div>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+  <script>
+    window.__timelines = window.__timelines || {};
+
+    const tl = gsap.timeline({ paused: true });
+
+    // Fade transitions
+    tl.to("#s2", { opacity: 1, duration: 0.3 }, 3);
+    tl.to("#s3", { opacity: 1, duration: 0.3 }, 7);
+    tl.to("#s4", { opacity: 1, duration: 0.3 }, 11);
+    tl.to("#s5", { opacity: 1, duration: 0.3 }, 15);
+    tl.to("#s6", { opacity: 1, duration: 0.3 }, 19);
+    tl.to("#s7", { opacity: 1, duration: 0.3 }, 23);
+    tl.to("#s8", { opacity: 1, duration: 0.3 }, 27);
+    tl.to("#s9", { opacity: 1, duration: 0.3 }, 31);
+
+    // Register timeline
+    window.__timelines["root"] = tl;
+  </script>
+</body>
+</html>

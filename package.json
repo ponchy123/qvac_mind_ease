@@ -1,0 +1,37 @@
+{
+  "name": "qvac-mind-ease",
+  "version": "1.0.0",
+  "description": "MindEase - 本地心理健康助手，使用QVAC SDK和MedPsy模型。完全离线运行，保护用户隐私。",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node test.js",
+    "build": "echo \"No build step required\""
+  },
+  "keywords": [
+    "qvac",
+    "medpsy",
+    "mental-health",
+    "edge-ai",
+    "privacy",
+    "local-ai",
+    "healthcare",
+    "wellness"
+  ],
+  "author": "MindEase Team",
+  "license": "MIT",
+  "dependencies": {
+    "@qvac/sdk": "latest"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/qvac-mind-ease.git"
+  },
+  "homepage": "https://github.com/your-username/qvac-mind-ease#readme",
+  "bugs": {
+    "url": "https://github.com/your-username/qvac-mind-ease/issues"
+  }
+}

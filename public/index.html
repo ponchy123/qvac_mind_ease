@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindEase - 本地心理健康助手</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>MindEase</h1>
+            <p class="subtitle">本地心理健康助手 · 完全隐私保护</p>
+            <div id="model-status" class="model-status">
+                <span class="status-dot"></span>
+                <span class="status-text">检查模型状态...</span>
+            </div>
+        </header>
+
+        <main>
+            <section class="mood-input">
+                <h2>情绪记录</h2>
+                
+                <div class="mood-slider">
+                    <label for="mood">当前情绪评分：</label>
+                    <input type="range" id="mood" min="1" max="10" value="5">
+                    <span id="mood-value">5</span>
+                </div>
+
+                <div class="mood-labels">
+                    <span>1 - 非常低落</span>
+                    <span>5 - 平静</span>
+                    <span>10 - 非常愉快</span>
+                </div>
+
+                <div class="thoughts-input">
+                    <label for="thoughts">分享你的想法：</label>
+                    <textarea id="thoughts" rows="4" placeholder="今天有什么想法或感受？..."></textarea>
+                </div>
+
+                <button id="analyze-btn" class="primary-btn">分析并获取建议</button>
+            </section>
+
+            <section class="advice-output" style="display: none;">
+                <h2>AI分析结果</h2>
+                <div class="advice-content">
+                    <div class="loading" style="display: none;">
+                        <div class="spinner"></div>
+                        <p>正在分析你的情绪...</p>
+                    </div>
+                    <div class="result"></div>
+                    <div class="streaming-indicator" style="display: none;">
+                        <div class="streaming-dot"></div>
+                        <div class="streaming-dot"></div>
+                        <div class="streaming-dot"></div>
+                        <span>正在生成...</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="history">
+                <h2>历史记录</h2>
+                <div class="history-list">
+                    <p class="empty-state">还没有记录，开始记录你的情绪吧！</p>
+                </div>
+            </section>
+
+            <section class="stats">
+                <h2>情绪趋势</h2>
+                <canvas id="trend-chart" width="400" height="200"></canvas>
+            </section>
+        </main>
+
+        <footer>
+            <p>Powered by QVAC SDK & MedPsy Models</p>
+            <p>所有数据本地处理，保护你的隐私</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="export.js"></script>
+    <script src="prediction.js"></script>
+</body>
+</html>
